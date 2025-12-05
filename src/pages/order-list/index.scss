@@ -1,0 +1,76 @@
+.order-list {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding: 20px;
+
+  .order-list-header {
+    margin-bottom: 20px;
+
+    .header-title {
+      font-size: 24px;
+      font-weight: bold;
+      color: #333;
+    }
+  }
+
+  .order-list-content {
+    .order-item {
+      background-color: #fff;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+      .order-item-header {
+        margin-bottom: 12px;
+
+        .order-no {
+          font-size: 14px;
+          color: #666;
+        }
+
+        .order-status {
+          font-size: 14px;
+          font-weight: bold;
+          padding: 4px 12px;
+          border-radius: 4px;
+
+          &.status-待付款 {
+            color: #ff6b6b;
+            background-color: #ffe0e0;
+          }
+
+          &.status-已发货 {
+            color: #4ecdc4;
+            background-color: #e0f7f5;
+          }
+
+          &.status-已完成 {
+            color: #95e1d3;
+            background-color: #e8f8f5;
+          }
+
+          &.status-待发货 {
+            color: #feca57;
+            background-color: #fff5e0;
+          }
+        }
+      }
+
+      .order-item-body {
+
+        .order-amount {
+          font-size: 20px;
+          font-weight: bold;
+          color: #ff6b6b;
+        }
+
+        .order-time {
+          font-size: 12px;
+          color: #999;
+        }
+      }
+    }
+  }
+}
+
