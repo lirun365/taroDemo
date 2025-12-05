@@ -29,13 +29,13 @@ export default class Index extends Component<PropsWithChildren> {
 
   render() {
     return (
-      <View className='index'>
-        <View className='index-header'>
-          <Text className='welcome-text'>欢迎使用 Taro Demo</Text>
+      <View className="index">
+        <View className="index-header">
+          <Text className="welcome-text">欢迎使用 Taro Demo</Text>
         </View>
-        <View className='index-content'>
+        <View className="index-content">
           <Button
-            className='nav-button'
+            className="nav-button"
             onClick={this.handleNavigateToOrderList}
           >
             查看订单列表
